@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_custom_timesheet_tree" model="ir.ui.view">
+            <name>custom.timesheet.tree</name>
+            <model>custom.timesheet</model>
+            <arch type="xml">
+                <tree string="Timesheet">
+                    <field name="start_date"/>
+                    <field name="description"/>
+                    <field name="duration"/>
+                </tree>
+            </arch>
+        </record>
+
+        <record id="view_custom_timesheet_form" model="ir.ui.view">
+            <name>custom.timesheet.form</name>
+            <model>custom.timesheet</model>
+            <arch type="xml">
+                <form string="Timesheet Form">
+                    <sheet>
+                        <group>
+                            <field name="start_date"/>
+                            <field name="duration"/>
+                            <field name="description"/>
+                        </group>
+                    </sheet>
+                </form>
+            </arch>
+        </record>
+
+        <record id="action_custom_timesheet" model="ir.actions.act_window">
+            <name>My Timesheet</name>
+            <res_model>custom.timesheet</res_model>
+            <view_mode>tree,form</view_mode>
+        </record>
+
+        <menuitem id="menu_custom_timesheet_root" name="Custom Timesheet" sequence="10"/>
+        <menuitem id="menu_custom_timesheet_sub" name="Daftar Kerja" parent="menu_custom_timesheet_root" action="action_custom_timesheet" sequence="10"/>
+
+    </data>
+</odoo>
