@@ -3,21 +3,21 @@
     <data>
 
         <record id="view_custom_timesheet_tree" model="ir.ui.view">
-            <name>custom.timesheet.tree</name>
-            <model>custom.timesheet</model>
-            <arch type="xml">
+            <field name="name">custom.timesheet.tree</field>
+            <field name="model">custom.timesheet</field>
+            <field name="arch" type="xml">
                 <tree string="Timesheet">
                     <field name="start_date"/>
                     <field name="description"/>
                     <field name="duration"/>
                 </tree>
-            </arch>
+            </field>
         </record>
 
         <record id="view_custom_timesheet_form" model="ir.ui.view">
-            <name>custom.timesheet.form</name>
-            <model>custom.timesheet</model>
-            <arch type="xml">
+            <field name="name">custom.timesheet.form</field>
+            <field name="model">custom.timesheet</field>
+            <field name="arch" type="xml">
                 <form string="Timesheet Form">
                     <sheet>
                         <group>
@@ -27,13 +27,13 @@
                         </group>
                     </sheet>
                 </form>
-            </arch>
+            </field>
         </record>
 
         <record id="action_custom_timesheet" model="ir.actions.act_window">
-            <name>My Timesheet</name>
-            <res_model>custom.timesheet</res_model>
-            <view_mode>tree,form</view_mode>
+            <field name="name">My Timesheet</field>
+            <field name="res_model">custom.timesheet</field>
+            <field name="view_mode">tree,form</field>
         </record>
 
         <menuitem id="menu_custom_timesheet_root" name="Custom Timesheet" sequence="10"/>
